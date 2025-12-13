@@ -1,30 +1,13 @@
 # Interview Prep Assistant
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+  Many students practice for interviews alone and are not sure if their answers are good or not. I wanted a simple tool that gives quick, honest feedback instead of just question lists.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/arjunpratapdas-projects/v0-interview-prep-assistant)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/lSNNB4oBZed)
-
-## Overview
-
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
-
-## Deployment
-
-Your project is live at:
-
-**[https://vercel.com/arjunpratapdas-projects/v0-interview-prep-assistant](https://vercel.com/arjunpratapdas-projects/v0-interview-prep-assistant)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.app/chat/lSNNB4oBZed](https://v0.app/chat/lSNNB4oBZed)**
+  Interview Prep Assistant lets you enter a target company and role, then generates realistic interview questions for that combination. You type your answer, and the app uses Google Gemini to score it on confidence, technical accuracy, and communication. It also points out a few strengths, areas to improve, and suggests a clearer version of the answer.
+  I built the project during the hackathon using a React frontend and a Node.js backend that talks to the Gemini API. The main challenge was getting stable JSON responses from the model and making the UI fast enough so it still feels responsive while the analysis runs. I learned how to design prompts for structured output and how to connect a full‑stack app to an AI model safely using environment variables for the API key.
 
 ## How It Works
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+1. For frontend, run npx next dev
+2. For backend, run npm run dev
+3. Then the backend will fetch the requests in which the frontend(client) is asking and ultimately the project will work seamlessly without any hassle
+
